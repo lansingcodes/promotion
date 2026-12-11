@@ -1,0 +1,64 @@
+# Holiday posts not tied to an event. All post at 10:00 AM Eastern.
+# Eve posts use the Claude Motion videos; Day posts use the stills from the
+# "Holiday social posts" design canvas (https://claude.ai/artifact/LFifyTeXP1SdHqSzR6skNv),
+# rendered to 1080x1080 PNGs. Buffer post IDs get recorded under each `posts:`.
+
+christmas_eve_lc:
+  due_at: 2026-12-24T10:00:00-05:00
+  video: cards/2026-12-25-christmas-lc.mp4
+  channels: [twitter-lansingcodes, bluesky-lansingcodes, linkedin-lansingcodes, instagram-lansingcodes]
+  text: "It's Christmas Eve. Whatever's on the list tonight, we hope it includes some time away from the keyboard. Merry Christmas from Lansing Codes. #LansingCodes"
+  posts: []
+
+christmas_eve_mitn:
+  due_at: 2026-12-24T10:00:00-05:00
+  video: cards/2026-12-25-christmas-mitn.mp4
+  channels: [twitter-democamplansing, bluesky-mitn, instagram-mitn]
+  text: "It's Christmas Eve. Wishing everyone in Mid-Michigan tech a cozy night with the people you love. Merry Christmas from the Michigan Technology Network. #LansingTech"
+  posts: []
+
+christmas_lc:
+  due_at: 2026-12-25T10:00:00-05:00
+  image: cards/2026-12-25-christmas-lc.png
+  alt: "A Christmas tree made of lines of code with a gold star on top, above the words Merry Christmas from Lansing Codes, on a navy background with falling snow."
+  channels: [twitter-lansingcodes, bluesky-lansingcodes, linkedin-lansingcodes, instagram-lansingcodes]
+  text: "Merry Christmas from Lansing Codes. Thanks for a year of talks, good questions and helping each other get unstuck. However you spend today, we hope it's a restful one. See you in 2027. https://www.lansing.codes #LansingCodes"
+  posts: []
+
+christmas_mitn:
+  due_at: 2026-12-25T10:00:00-05:00
+  image: cards/2026-12-25-christmas-mitn.png
+  alt: "The Michigan mitten drawn as a circuit board with colored Christmas lights on its nodes, above the words Merry Christmas from the Michigan Technology Network."
+  channels: [twitter-democamplansing, bluesky-mitn, instagram-mitn]
+  text: "Merry Christmas from the Michigan Technology Network. Thank you to everyone building and showing up for tech in Mid-Michigan this year. We hope today is a restful one. #LansingTech"
+  posts: []
+
+new_years_eve_lc:
+  due_at: 2026-12-31T10:00:00-05:00
+  video: cards/2027-01-01-new-year-lc.mp4
+  channels: [twitter-lansingcodes, bluesky-lansingcodes, linkedin-lansingcodes, instagram-lansingcodes]
+  text: "Last commit of 2026. Thanks for every meetup, talk and good question this year, Lansing. Happy New Year from Lansing Codes. See you in 2027. #LansingCodes #LansingTech"
+  posts: []
+
+new_years_eve_mitn:
+  due_at: 2026-12-31T10:00:00-05:00
+  video: cards/2027-01-01-new-year-mitn.mp4
+  channels: [twitter-democamplansing, bluesky-mitn, instagram-mitn]
+  text: "Here's to a strong finish to 2026 and a good start to 2027 for tech in Mid-Michigan. Happy New Year from the Michigan Technology Network. #LansingTech"
+  posts: []
+
+new_year_lc:
+  due_at: 2027-01-01T10:00:00-05:00
+  image: cards/2027-01-01-new-year-lc.png
+  alt: "A terminal showing a git diff that changes version 2026 to version 2027, with confetti and the words Happy New Year from Lansing Codes. Every local tech event at lansing.codes."
+  channels: [twitter-lansingcodes, bluesky-lansingcodes, linkedin-lansingcodes, instagram-lansingcodes]
+  text: "Happy New Year from Lansing Codes. Every local tech event for 2027 lands on one calendar at https://www.lansing.codes, and the conversation keeps going on Slack all year: https://slack.lansing.codes #LansingCodes #LansingTech"
+  posts: []
+
+new_year_mitn:
+  due_at: 2027-01-01T10:00:00-05:00
+  image: cards/2027-01-01-new-year-mitn.png
+  alt: "The year 2027 in gold above the Michigan mitten drawn as a circuit board with fireworks bursting from its nodes, and the words Happy New Year from the Michigan Technology Network."
+  channels: [twitter-democamplansing, bluesky-mitn, instagram-mitn]
+  text: "Happy New Year from the Michigan Technology Network. Here's to another year of building tech in Mid-Michigan. See what's coming up around town at https://www.lansing.codes #LansingTech"
+  posts: []
